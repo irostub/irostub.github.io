@@ -6,8 +6,8 @@ tags:
   - intellij
   - OAuth
   - organizations
-canonical_url: "https://roxy.iro.ooo/tips/github-organization-oauth"
-redirect_to: https://roxy.iro.ooo/tips/github-organization-oauth
+canonical_url: "https://nirobase.me/posts/210126-github-organization-oauth/"
+redirect_to: https://nirobase.me/posts/210126-github-organization-oauth/
 ---
 
 ## github에서 타사 앱 OAuth 권한을 주자
