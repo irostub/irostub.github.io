@@ -3,6 +3,8 @@ title: jekyll serve 실행시 webrick (LoadError) 발생 해결
 category: information
 tags:
 - gitblog
+canonical_url: "https://nirobase.me/posts/211115-jekyll-serve-webrick-loaderror/"
+redirect_to: https://nirobase.me/posts/211115-jekyll-serve-webrick-loaderror/
 ---
 
 깃블로그 서버를 실행하려고 jekyll serve를 실행시 다음과 같은 오류 스택이 뜨며 서버가 정상실행이 안되는 경우가 있다.

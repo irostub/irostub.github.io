@@ -7,8 +7,8 @@ tags:
 toc: true
 toc_sticky: true
 toc_label: "목차"
-canonical_url: "https://roxy.iro.ooo/infra/protocol/http/http-idempotent"
-redirect_to: https://roxy.iro.ooo/infra/protocol/http/http-idempotent
+canonical_url: "https://nirobase.me/posts/210620-http-idempotent/"
+redirect_to: https://nirobase.me/posts/210620-http-idempotent/
 ---
 
 # HTTP 메서드의 속성, 멱등(Idempotent)이란?

@@ -4,6 +4,8 @@ category: dependency
 tags:
   - Lombok
   - MapStruct
+canonical_url: "https://nirobase.me/posts/211115-mapstruct-npe-issue/"
+redirect_to: https://nirobase.me/posts/211115-mapstruct-npe-issue/
 ---
 
 # MapStruct와 Lombok의 우선순위 문제 및 바인딩 문제

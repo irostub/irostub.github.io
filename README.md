@@ -1,1 +1,1 @@
-# https://roxy.iro.ooo/ 로 블로그를 이전합니다.
+# 블로그를 https://nirobase.me/ 로 옮겼습니다.

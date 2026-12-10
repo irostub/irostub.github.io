@@ -6,6 +6,8 @@ tags:
 - git
 - github
 - gpgsign
+canonical_url: "https://nirobase.me/posts/211115-how-to-github-desktop-commit-sign/"
+redirect_to: https://nirobase.me/posts/211115-how-to-github-desktop-commit-sign/
 ---
 
 ## .gitconfig를 고치자
